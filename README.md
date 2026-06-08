@@ -1,4 +1,4 @@
-# 🗺️ Dataf Cleaner
+# 🗺️ Data Cleaner
 
 A powerful, intelligent tool for cleaning and standardizing Nigerian Local Government Area (LGA) names using fuzzy matching and reference data. Perfect for data cleaning tasks involving messy Nigerian location data.
 
